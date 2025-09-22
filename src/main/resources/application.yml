@@ -1,0 +1,20 @@
+
+spring:
+  application:
+    name: TSU_JV250211_MD05_SS05
+  datasource:
+    url: jdbc:mysql://localhost:3306/session05_MD05?createDatabaseIfNotExist=true
+    username: root
+    password: Sanghao8488@
+  jooq:
+    sql-dialect: org.hibernate.dialect.MySQL8Dialect
+  jpa:
+    hibernate:
+      ddl-auto: update
+      naming:
+        physical-strategy: org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl
+        implicit-strategy: org.hibernate.boot.model.naming.ImplicitNamingStrategyLegacyJpaImpl
+    properties:
+      hibernate:
+        format_sql: true
+        show_sql: true
